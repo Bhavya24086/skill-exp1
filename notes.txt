@@ -1,1 +1,1 @@
-echo "These are project notes"
+Git version control lab practice
